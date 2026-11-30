@@ -8,8 +8,7 @@ with Adaption models such as `glm-5.2`, `deepseek-v4-flash` and `qwen3.8-27b`.
 
 ## Installation
 
-You need OpenClaw `2026.11.10` or newer and an Adaption API key (`pt_live_…`)
-with the `inference:write` scope.
+You need OpenClaw `2026.11.10` or newer and an Adaption API key (`pt_live_…`).
 
 ```bash
 openclaw plugins install @adaption/openclaw-provider
@@ -26,12 +25,12 @@ export ADAPTION_API_KEY=pt_live_...
 openclaw onboard --non-interactive --accept-risk --auth-choice adaption-api-key
 ```
 
-Onboarding sets `adaption/glm-5.2` as the default model.
+Onboarding sets `adaption/deepseek-v4-flash` as the default model.
 
 ## Choose a model
 
 ```bash
-openclaw models set adaption/deepseek-v4-flash
+openclaw models set adaption/glm-5.2
 openclaw agent exec "Summarize this repository" --model adaption/qwen3.8-27b
 ```
 

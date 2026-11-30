@@ -12,7 +12,7 @@
       "adaption": {
         "baseUrl": "https://api.prod.adaptionlabs.ai/api/v1",
         "api": "openai-completions",
-        "defaultModel": "glm-5.2",
+        "defaultModel": "deepseek-v4-flash",
         "models": [
           {
             "id": "glm-5.2",
