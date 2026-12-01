@@ -47,6 +47,21 @@ openclaw agent exec "Summarize this repository" --model adaption/qwen3.8-27b
 Models that cannot call tools are not listed, because the OpenClaw agent needs
 tool calls to work.
 
+## Adaption tools (MCP)
+
+The plugin also adds the Adaption MCP server, so the agent can work with your
+datasets and inference stacks and search the Adaption docs.
+
+To connect it, open the Adaption page in **Settings → Plugins** in OpenClaw and
+select **Sign in**. Approve access in the browser. The status changes to
+**Connected**.
+
+Without the OpenClaw UI, connect the server with your API key instead:
+
+```bash
+openclaw mcp set adaption '{"url":"https://api.prod.adaptionlabs.ai/api/v1/mcp","headers":{"Authorization":"Bearer ${ADAPTION_API_KEY}","x-adaption-source":"openclaw-plugin"}}'
+```
+
 ## Configuration
 
 | Setting | Default | Use |
