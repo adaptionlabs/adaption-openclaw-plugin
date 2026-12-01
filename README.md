@@ -11,7 +11,7 @@ with Adaption models such as `glm-5.2`, `deepseek-v4-flash` and `qwen3.8-27b`.
 You need OpenClaw `2026.11.10` or newer and an Adaption API key (`pt_live_…`).
 
 ```bash
-openclaw plugins install @adaption/openclaw-provider
+openclaw plugins install @adaptionlabs/openclaw-provider
 ```
 
 ## Sign in
@@ -65,8 +65,17 @@ npm install
 npm run typecheck
 npm test
 npm pack
-openclaw plugins install npm-pack:./adaption-openclaw-provider-0.1.0.tgz --force --accept-capabilities
+openclaw plugins install npm-pack:./adaptionlabs-openclaw-provider-0.1.0.tgz --force --accept-capabilities
 ```
+
+## Release
+
+1. Bump `version` in `package.json` (`npm version <x.y.z> --no-git-tag-version`)
+   and add a `CHANGELOG.md` entry. Merge it to `main`.
+2. Create a GitHub release with the tag `v<x.y.z>` on `main`.
+
+The `Publish to npm` workflow then checks the tag, builds, tests and publishes
+the package with npm trusted publishing. No npm token is stored in the repo.
 
 ## License
 
