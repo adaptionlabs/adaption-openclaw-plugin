@@ -1,5 +1,5 @@
 {
-  "name": "@adaption/openclaw-provider",
+  "name": "@adaptionlabs/openclaw-provider",
   "version": "0.1.0",
   "description": "Adaption model provider plugin for OpenClaw.",
   "license": "MIT",
@@ -32,7 +32,7 @@
   "openclaw": {
     "extensions": ["./dist/index.js"],
     "install": {
-      "npmSpec": "@adaption/openclaw-provider",
+      "npmSpec": "@adaptionlabs/openclaw-provider",
       "defaultChoice": "npm",
       "minHostVersion": ">=2026.11.10"
     },
