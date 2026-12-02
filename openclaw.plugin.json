@@ -149,6 +149,20 @@
       "cliDescription": "Adaption API key"
     }
   ],
+  "mcpServers": {
+    "adaption": {
+      "transport": "streamable-http",
+      "url": "https://api.prod.adaptionlabs.ai/api/v1/mcp",
+      "headers": {
+        "x-adaption-source": "openclaw-plugin"
+      },
+      "auth": "oauth",
+      "oauth": {
+        "scope": "adaption-mcp:read adaption-mcp:write",
+        "clientMetadataUrl": "https://api.prod.adaptionlabs.ai/api/v1/oauth/clients/openclaw.json"
+      }
+    }
+  },
   "configSchema": {
     "type": "object",
     "additionalProperties": false,
